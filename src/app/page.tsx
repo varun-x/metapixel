@@ -20,8 +20,8 @@ const href = "https://t.me/+VOibJkKgcRxkYjc6";
 
 export default function ExampleComponentDemo() {
   return (
-    <WarpBackground className="min-h-screen flex items-center justify-center px-3">
-      <div className="w-full max-w-sm sm:max-w-md">
+    <WarpBackground className="min-h-screen flex items-center justify-center px-3 bg-gradient-to-b from-[#5173c9] to-[#1b40ae]">
+      <div className="-mt-10 w-full max-w-sm sm:max-w-md">
         <Card className="rounded-xl shadow-xl border">
           <CardContent className="flex flex-col gap-6 p-5 text-center">
 
@@ -89,23 +89,25 @@ export default function ExampleComponentDemo() {
             </CardDescription>
 
             {/* Join Now Button - 2 */}
-            <Link href={href} target="_blank">
-              <Button>
-                LIMITED ACCESS FILLING FAST
-              </Button>
-            </Link>
+
 
             {/* Trust Line */}
             <ul className="space-y-3 text-sm sm:text-base text-muted-foreground text-left">
               {[
-                "🔥 Daily coding tips & real-world dev hacks",
-                "🚀 System design, startups & career growth",
+                "🔥 Daily tips & real-world hacks",
+                "🚀 exclusive design, strategy & rapid growth",
                 "💎 Exclusive resources jo kahin aur nahi milenge",
                 "🤝 Direct community access – no fake hype",
               ].map((text, i) => (
                 <li key={i}>• {text}</li>
               ))}
             </ul>
+            <Link href={href} target="_blank">
+              <Button className="rounded-full bg-gradient-to-b from-[#5173c9] to-[#1b40ae] ">
+                Seats Kam Hain - Jaldi Karo!
+              </Button>
+            </Link>
+
           </CardContent>
         </Card>
       </div>
