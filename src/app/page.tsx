@@ -19,7 +19,7 @@ import { Cover } from "@/components/ui/cover";
 const href = "https://t.me/+VOibJkKgcRxkYjc6";
 
 export default function ExampleComponentDemo() {
-  if(false){
+  if(true){
   return (
     <WarpBackground className="min-h-screen flex items-center justify-center px-3 bg-gradient-to-b from-[#5173c9] to-[#1b40ae]">
       <div className="-mt-10 w-full max-w-sm sm:max-w-md">
